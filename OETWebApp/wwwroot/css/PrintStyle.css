@@ -1,0 +1,100 @@
+﻿body { margin: 0 }
+.sheet-outer {
+    margin: 0;
+}
+.sheet {
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+    box-sizing: border-box;
+    page-break-after: always;
+}
+
+@media screen {
+    body { 
+        background: #e0e0e0 
+    }
+   
+    .sheet {
+        background: white;
+        box-shadow: 0 .5mm 2mm rgba(0,0,0,.3); 
+        margin: 5mm auto;
+    }
+}
+
+.sheet-outer.A4 .sheet { 
+    width: 1008px; 
+    height: 296mm 
+}
+.sheet.padding-5mm { padding: 5mm }
+
+@page {
+    size: A4;
+    margin: 0
+}
+@media print {
+    .sheet-outer.A4, .sheet-outer.A5.landscape { 
+        width: 1008px; 
+    }
+}
+
+.logo-image{
+    height:80px;
+}
+
+.header-title{
+        padding: 0px;
+    margin: 0px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.header-title-sub{
+            padding: 0px;
+    margin: 0px;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.pad-table{
+        width: 100%;
+    padding: 10px 20px 10px 20px  ;
+  
+}
+
+.font-12{
+    font-size:15px;
+}
+
+.font-11{
+    font-size:12px;
+}
+.final_ans {
+    position: relative;
+    display: inline-block;
+}
+
+.final_ans::before, .final_ans::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: black;
+}
+
+.final_ans::before {
+    bottom: -5px;
+}
+
+.final_ans::after {
+    bottom: -8px;
+}
+.rti {
+    margin-bottom: 0.5rem !important;
+    font-weight: bolder !important;
+
+}
+.tamil_let{
+    font-size:14px;
+}

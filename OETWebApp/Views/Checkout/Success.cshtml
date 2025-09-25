@@ -1,0 +1,93 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutDashBoard.cshtml";
+}
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
+
+<h2>Payment Successful</h2>
+<p>Thank you for your purchase! Your payment has been successfully processed.</p>
+
+<div id="qrResult"></div>
+
+<br />
+<br />
+<button onclick="window.print()">Print QR Code</button>
+
+
+<script>
+
+
+    jQuery.ajax(
+        {
+
+            type: "POST",
+            url: "@Url.Action("Generate", "Payment")",
+            dataType: "json",      // important for JSON
+            data: {},
+
+            success: function (operationRef) {
+                if (operationRef.isOperated) {
+                    console.log("Hello");
+
+                    // window.location.href = '@Url.Action("Generate", "Payment")';
+
+                    $("#qrResult").html("<img src='" + operationRef.dataStack + "' width='200' height='200' />");
+
+                }
+                else {
+                    swal({ title: "Error !", text: operationRef.errorShow + " , " + operationRef.errorMessage, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+
+
+</script>
+
+@* 
+<script>
+
+    CreateQr();
+
+    function CreateQr() {
+       
+        jQuery.ajax(
+            {
+
+                type: "POST",
+                url: "@Url.Action("Generate", "Payment")",
+                dataType: "json",      // important for JSON
+                data: { },
+
+                success: function (operationRef) {
+                    if (operationRef.isOperated) {
+                        console.log("Hello");
+
+                        // window.location.href = '@Url.Action("Generate", "Payment")';
+
+                        $("#qrResult").html("<img src='" + operationRef.dataStack + "' width='200' height='200' />");
+
+                    }
+                    else {
+                        swal({ title: "Error !", text: operationRef.errorShow + " , " + operationRef.errorMessage, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                        });
+                    }
+                },
+                failure: function (errMsg) {
+                    alert(errMsg);
+                }
+            });
+    }
+
+</script> *@

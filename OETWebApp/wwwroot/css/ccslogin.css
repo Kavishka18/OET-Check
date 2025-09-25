@@ -1,0 +1,97 @@
+﻿.loginBody{
+    margin-top:60px;
+    position:fixed;
+}
+
+.nav img {
+    width: 300px;
+}
+
+.google img {
+    width: 20px;
+}
+
+.loginHere p {
+    font-weight: lighter;
+    font-size: 30px;
+}
+
+.langWrap a {
+    font-size: 14px;
+    color: #434141;
+}
+
+.mainImg {
+    margin-top: 60px;
+}
+.mainImg img {
+        margin-left: 10px;
+        width: 1200vh;
+    }
+
+.rightBox {
+    margin-top:10%;
+}
+
+input {
+    display: block;
+    height: 50px;
+    width: 95%;
+    margin: 0 auto;
+    border: none;
+    &::placeholder
+
+{
+    -webkit-transform: translateY(0px);
+    transform: translateY(0px);
+    -webkit-transition: .5s;
+    transition: .5s;
+}
+
+&:hover,
+&:focus,
+&:active:focus {
+    color: #000000;
+    outline: none;
+    border-bottom: 1px solid #2d22ff;
+    &::placeholder
+
+{
+    color: #4e22ff;
+    position: relative;
+    -webkit-transform: translateY(-20px);
+    transform: translateY(-20px);
+}
+
+}
+}
+
+.email,
+.pwd {
+    font-size: 12px;
+    position: relative;
+    z-index: 1;
+    border-bottom: 1px solid rgba(0, 0, 0, .1);
+    font-family: 'Open Sans', sans-serif;
+    text-transform: uppercase;
+    color: #858585;
+    font-weight: lighter;
+    -webkit-transition: .5s;
+    transition: .5s;
+}
+
+#exampleModal,
+#ModalCenter {
+    margin-top: 100px;
+}
+
+@media only screen and (max-width:1300px) {
+    .mainImg {
+        max-width: 45%;
+        margin-top: 100px;
+    }
+
+    .rightBox {
+        min-width: 50vw;
+    }
+}

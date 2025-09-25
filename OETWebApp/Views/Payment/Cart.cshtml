@@ -1,0 +1,258 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutDashBoard.cshtml";
+}
+
+@model List<OETWebApp.Models.CartItem>
+
+
+<h2>Your Cart</h2>
+
+<div class="row min-hgt-page">
+    <div class="col-md-12 pad-page-dashboard">
+        <div class="row">
+            <div class="col-md-12 pad-dash">
+                <div class="row">
+                    <div class="col-md-12 dash-inner main-nav-border">
+
+                        @if (!Model.Any())
+                        {
+                            <p>Your cart is empty.</p>
+                        }
+                        else
+                        {
+                        <table id="tableMain" class="table table-striped table-bordered hover display" style="width:100%">
+                            <thead>
+                                <tr>
+
+                                    <th>Item</th>
+                                    <th>Price</th>
+                                    <th>Quantity</th>
+                                    <th>Total</th>
+                                    <th></th>
+
+                                </tr>
+                            </thead>
+                            <tbody>
+
+                                    @foreach (var item in Model)
+                                    {
+                                        <tr>
+                                            <td>
+                                                <img src="@item.ImageUrl" alt="@item.ProductName" width="60" />
+                                                <br />
+                                                @item.ProductName
+                                            </td>
+                                            <td class="price">@item.Price.ToString("C")</td>
+                                            <td>
+                                                <form asp-action="UpdateQuantity" method="post">
+                                                    <input type="hidden" name="id" value="@item.ProductId"class="productid"/>
+                                                    <input type="number" name="quantity" value="@item.Quantity" min="1" class="quantity form-control w-50 d-inline" />
+                                                    <button type="submit" class="btn btn-sm btn-primary">Update</button>
+                                                </form>
+                                            </td>
+                                            <td>@item.Total.ToString("C")</td>
+                                            <td>
+                                                <a asp-action="Remove" asp-route-id="@item.ProductId" class="btn btn-danger btn-sm">Remove</a>
+                                            </td>
+                                        </tr>
+                                    }
+                            </tbody>
+                        </table>
+                           
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h3>Total: @Model.Sum(x => x.Total).ToString("C")</h3>
+                                </div>
+                                <div class="col-md-6 d-flex justify-content-end">
+                                    <button type="button" class="btn btn-warning" id="payBill">Pay Now</button>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="qrResult"></div>
+
+<script>
+
+    $("#payBill").click(function () {
+        var tableData = [];
+        var rows = $("#tableMain tbody tr"); // all rows
+
+        // Use for loop
+        for (var i = 0; i < rows.length; i++) {
+            var cols = $(rows[i]).find("td");
+
+            var row = $(rows[i]);
+            var productId = row.find(".productid").val(); // from data attribute
+            var price = parseFloat(row.find(".price").text().replace(/[^0-9.-]+/g, "")); // remove currency symbol
+            var quantity = parseInt(row.find(".quantity").val());
+           // var total = price * quantity;
+
+            tableData.push({
+                ProductId: productId,
+                Price: price,
+                Quantity: quantity,
+                //Total: total
+            });
+
+
+
+           // tableData.push(rowData);
+        }
+
+        //console.log(tableData);
+
+        jQuery.ajax(
+            {
+
+                type: "POST",
+                url: "@Url.Action("InsertToPayment", "Payment")",
+                dataType: "json",      // important for JSON
+                data: { tableData : tableData },
+
+                success: function (operationRef) {
+                    if (operationRef.isOperated) {
+                        
+
+                        var dataList = operationRef.dataStack;
+
+                        console.log(dataList);
+
+                         payBillCard();
+
+                     
+
+                        // CreateQr(dataList);
+
+                        // payBillCard().then(function (response) {
+                        //     // runs after payBillCard is complete
+                        //     CreateQr(dataList);
+                        // }).catch(function (err) {
+                        //     console.error("Payment failed:", err);
+                        // });
+
+                       
+                    }
+                    else {
+                        swal({ title: "Error !", text: operationRef.errorShow + " , " + operationRef.errorMessage, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                        });
+                    }
+                },
+                failure: function (errMsg) {
+                    alert(errMsg);
+                }
+            });
+    });
+
+
+    function CreateQr(dataList) {
+        console.log(dataList);
+        jQuery.ajax(
+            {
+
+                type: "POST",
+                url: "@Url.Action("Generate", "Payment")",
+                dataType: "json",      // important for JSON
+                data: { dataListNew: dataList },
+
+                success: function (operationRef) {
+                    if (operationRef.isOperated) {
+                        console.log("Hello");
+
+                       // window.location.href = '@Url.Action("Generate", "Payment")';
+
+                        $("#qrResult").html("<img src='" + operationRef.dataStack + "' width='200' height='200' />");
+                       
+                    }
+                    else {
+                        swal({ title: "Error !", text: operationRef.errorShow + " , " + operationRef.errorMessage, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                        });
+                    }
+                },
+                failure: function (errMsg) {
+                    alert(errMsg);
+                }
+            });
+    }
+
+</script>
+
+
+<script src="https://js.stripe.com/v3/"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+    var stripe = Stripe('pk_test_51S3cGaLyIcVwpOFy3RJ01k0cQPF3uQHGb49EE4CibWBucvctiH4lGpLoRFMM73OvaHkIqhML4ZiahrvKBe7847kw001aywxlyI'); // Replace with your publishable key
+
+    function payBillCard() {
+
+            var data = {
+                // productName: $("#productName").val(),
+                // productDescription: $("#productDescription").val(),
+                // amount: parseInt($("#amount").val()), // amount in cents
+                // currency: $("#currency").val()
+
+                productName: "Demo Product",
+                productDescription: "This is a test product",
+                amount: 2000,  // amount in cents = $20.00
+                currency: "usd"
+            };
+
+            $.ajax({
+
+                url: "@Url.Action("CreateCheckoutSession", "Checkout")",
+                type: "POST",
+                contentType: "application/json",
+                data: JSON.stringify(data),
+                success: function (session) {
+                    stripe.redirectToCheckout({ sessionId: session.sessionId });
+                },
+                error: function (xhr, status, error) {
+                    console.error("Error:", error);
+                    alert("Payment could not be processed. Check console for details.");
+                }
+            });
+
+    }
+
+    // $("#checkout-button").on("click", function () {
+    //     var data = {
+    //         // productName: $("#productName").val(),
+    //         // productDescription: $("#productDescription").val(),
+    //         // amount: parseInt($("#amount").val()), // amount in cents
+    //         // currency: $("#currency").val()
+
+    //         productName: "Demo Product",
+    //         productDescription: "This is a test product",
+    //         amount: 2000,  // amount in cents = $20.00
+    //         currency: "usd"
+    //     };
+
+    //     $.ajax({
+
+    //         url: "@Url.Action("CreateCheckoutSession", "Checkout")",
+    //         type: "POST",
+    //         contentType: "application/json",
+    //         data: JSON.stringify(data),
+    //         success: function (session) {
+    //             stripe.redirectToCheckout({ sessionId: session.sessionId });
+    //         },
+    //         error: function (xhr, status, error) {
+    //             console.error("Error:", error);
+    //             alert("Payment could not be processed. Check console for details.");
+    //         }
+    //     });
+    // });
+</script>
+
+
+
+

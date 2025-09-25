@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\dbcontext\\queryaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\dbcontext\\queryaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\views\\checkout\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\views\\checkout\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\views\\payment\\qrcodeview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\views\\payment\\qrcodeview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\views\\payment\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\views\\payment\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\views\\shared\\_layoutdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\views\\shared\\_layoutdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\controllers\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\controllers\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\views\\event\\createevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\views\\event\\createevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\views\\main\\usermanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\views\\main\\usermanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\views\\event\\solvedevetlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\views\\event\\solvedevetlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|d:\\freelance\\fiverr\\2025\\2025-08-31\\oetwebapp\\oetwebapp\\dbcontext\\sqlcontextconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D2F28D-1CBF-41B6-956E-53F871AD5669}|OETWebApp\\OETWebApp.csproj|solutionrelative:oetwebapp\\dbcontext\\sqlcontextconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Checkout\\Success.cshtml",
+              "RelativeDocumentMoniker": "OETWebApp\\Views\\Checkout\\Success.cshtml",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Checkout\\Success.cshtml",
+              "RelativeToolTip": "OETWebApp\\Views\\Checkout\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T19:37:13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QRCodeView.cshtml",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Payment\\QRCodeView.cshtml",
+              "RelativeDocumentMoniker": "OETWebApp\\Views\\Payment\\QRCodeView.cshtml",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Payment\\QRCodeView.cshtml",
+              "RelativeToolTip": "OETWebApp\\Views\\Payment\\QRCodeView.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T19:29:09.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "OETWebApp\\Controllers\\CheckoutController.cs",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "OETWebApp\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T17:54:41.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "OETWebApp\\Controllers\\PaymentController.cs",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "OETWebApp\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAAAPYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:56:42.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Payment\\Cart.cshtml",
+              "RelativeDocumentMoniker": "OETWebApp\\Views\\Payment\\Cart.cshtml",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Payment\\Cart.cshtml",
+              "RelativeToolTip": "OETWebApp\\Views\\Payment\\Cart.cshtml",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T16:58:03.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QueryAccess.cs",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\DbContext\\QueryAccess.cs",
+              "RelativeDocumentMoniker": "OETWebApp\\DbContext\\QueryAccess.cs",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\DbContext\\QueryAccess.cs",
+              "RelativeToolTip": "OETWebApp\\DbContext\\QueryAccess.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAuwKUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T18:17:49.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_LayoutDashBoard.cshtml",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Shared\\_LayoutDashBoard.cshtml",
+              "RelativeDocumentMoniker": "OETWebApp\\Views\\Shared\\_LayoutDashBoard.cshtml",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Shared\\_LayoutDashBoard.cshtml",
+              "RelativeToolTip": "OETWebApp\\Views\\Shared\\_LayoutDashBoard.cshtml",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAAAB0BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T18:01:00.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainController.cs",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Controllers\\MainController.cs",
+              "RelativeDocumentMoniker": "OETWebApp\\Controllers\\MainController.cs",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Controllers\\MainController.cs",
+              "RelativeToolTip": "OETWebApp\\Controllers\\MainController.cs",
+              "ViewState": "AgIAAN0BAAAAAAAAAAAnwP8AAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:56:42.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SqlContextConnection.cs",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\DbContext\\SqlContextConnection.cs",
+              "RelativeDocumentMoniker": "OETWebApp\\DbContext\\SqlContextConnection.cs",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\DbContext\\SqlContextConnection.cs",
+              "RelativeToolTip": "OETWebApp\\DbContext\\SqlContextConnection.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAwG0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T03:25:08.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateEvent.cshtml",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Event\\CreateEvent.cshtml",
+              "RelativeDocumentMoniker": "OETWebApp\\Views\\Event\\CreateEvent.cshtml",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Event\\CreateEvent.cshtml",
+              "RelativeToolTip": "OETWebApp\\Views\\Event\\CreateEvent.cshtml",
+              "ViewState": "AgIAAOcBAAAAAAAAAIBJwAgCAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T15:26:22.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserManagement.cshtml",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Main\\UserManagement.cshtml",
+              "RelativeDocumentMoniker": "OETWebApp\\Views\\Main\\UserManagement.cshtml",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Main\\UserManagement.cshtml",
+              "RelativeToolTip": "OETWebApp\\Views\\Main\\UserManagement.cshtml",
+              "ViewState": "AgIAAMQBAAAAAAAAAAAIwM4BAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T17:48:01.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SolvedEvetList.cshtml",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Event\\SolvedEvetList.cshtml",
+              "RelativeDocumentMoniker": "OETWebApp\\Views\\Event\\SolvedEvetList.cshtml",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Event\\SolvedEvetList.cshtml",
+              "RelativeToolTip": "OETWebApp\\Views\\Event\\SolvedEvetList.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwE0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T15:39:29.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "OETWebApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "OETWebApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T07:38:32.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EventController.cs",
+              "DocumentMoniker": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Controllers\\EventController.cs",
+              "RelativeDocumentMoniker": "OETWebApp\\Controllers\\EventController.cs",
+              "ToolTip": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\Controllers\\EventController.cs",
+              "RelativeToolTip": "OETWebApp\\Controllers\\EventController.cs",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAYwAsBAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:56:42.203Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

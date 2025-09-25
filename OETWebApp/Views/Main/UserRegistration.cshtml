@@ -1,0 +1,261 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutLogin.cshtml";
+}
+<div class="row">
+    <div class="col-md-10 offset-md-1">
+        <div class="row">
+
+            <div class="col-md-12 card-sec mainRegistrationDiv">
+                <h4>User Registration</h4>
+                <div class="col-md-12 pad-form-data">
+                    <div class="row mar-form-data">
+
+                        <div class="col-md-12 card-sec">
+                            <h5>Personal Details</h5>
+                            <hr />
+                            <div class="col-md-12 pad-form-data">
+                                <div class="row mar-form-data">
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputUsername">Username</label>
+                                            <input id="inputUsername" value="" type="text" placeholder="Username" class="form-control input-md">
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="optionGender">Gender</label>
+                                            <select class="form-control selectpicker show-tick" id="optionGender">
+                                                <option value="Male">Male</option>
+                                                <option value="Female">Female</option>
+                                            </select>
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputNameWithInitials">Name with Initials</label>
+                                            <div class="input-group">
+                                                <input id="inputNameWithInitials" value="" type="text" placeholder="Name with Initials" class="form-control input-md">
+
+                                            </div>
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputNameForInitials">Name Represented by Initials</label>
+                                            <div class="input-group">
+                                                <input id="inputNameForInitials" value="" type="text" placeholder="Name Represented by Initials" class="form-control input-md">
+
+                                            </div>
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputCallingName">Calling Name</label>
+                                            <div class="input-group">
+                                                <input id="inputCallingName" value="" type="text" placeholder="Calling Name" class="form-control input-md">
+                                            </div>
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputDateOfBirth">Date of Birth</label>
+                                            <input id="inputDateOfBirth" readonly value="" class="form-control datepicker " placeholder="Date of Birth" type="text">
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputNic">NIC</label>
+                                            <input id="inputNic" placeholder="NIC" value="" class="form-control" type="text">
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputPermenantAddress">Permanent Address</label>
+                                            <textarea id="inputPermenantAddress" rows="3" placeholder="Permanent Address" class="form-control input-md"></textarea>
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputPersonalMobile">Personal Mobile Number</label>
+                                            <input id="inputPersonalMobile" value="" name="perMobile" type="text" placeholder="Personal Mobile" class="form-control input-md">
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputPersonalEmail">Personal Email</label>
+                                            <input id="inputPersonalEmail" value="" type="text" placeholder="Personal Email" class="form-control input-md">
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputPersonalEmail">Password</label>
+                                            <input id="inputPassWord" value="" type="password" placeholder="PassWord" class="form-control input-md">
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 pad-form-data">
+                                        <div class="form-group">
+                                            <label for="inputPersonalEmail">Re Enter Password</label>
+                                            <input id="inputPassWordNew" value="" type="password" placeholder="PassWord" class="form-control input-md">
+                                            <i class="red-color font-12">This field is required</i>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="col-md-12 pad-form-data">
+                            <div class="text-right">
+                                <button class="btn btn-secondary" id="cancel" name="cancel">Cancel</button>
+                                <button id="buttonSubmit" name="addUser" class="btn btn-success">Submit</button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script id="core">
+    function OpenModal(modalName) {
+        $('#' + modalName).modal('show');
+    }
+
+    function CloseModal(modalName) {
+        $('#' + modalName).modal('hide');
+    }
+
+    function DisableEnableElements(element, isEnable) {
+        if (isEnable) {
+            element.disabled = false;
+            element.style.opacity = '1';
+        }
+        else {
+            element.disabled = true;
+            element.style.opacity = '0.5';
+        }
+    }
+
+    function isNormalInteger(str) {
+        return parseFloat(str) === str >>> 0;
+    }
+
+    function isIntegerValue(str) {
+        return /^\d+$/.test(str);
+    }
+
+    function IsValidNumber(givenNumber) {
+        var enteredNumber = givenNumber;
+        if (/^\d+$/.test(enteredNumber)) {
+            if (enteredNumber.length == 10) {
+                if (enteredNumber.substring(0, 2) == "07") {
+                    return true;
+                }
+                else {
+                    return false;
+                }
+            }
+            else {
+                return false;
+            }
+        }
+        return false;
+    }
+
+</script>
+
+<script id="scriptMain">
+
+    $(document).ready(function () {
+        $('.datepicker').datepicker({ format: 'yyyy/mm/dd' });
+
+        var d = new Date();
+        var dateString = d.getFullYear() + "/" + ('0' + (d.getMonth() + 1)).slice(-2) + "/" + ('0' + d.getDate()).slice(-2);
+        inputDateOfBirth.value = "1990/07/10";
+
+        
+    });
+
+
+</script>
+
+
+<script id="scriptAdd">
+
+    $('#buttonSubmit').click(function () {
+        //alert("Hello");
+        AddNewUser();
+    });
+
+
+    function AddNewUser() {
+        var form_data = new FormData();
+     
+        var insertDic = GetInsertDataDic();
+        form_data.append("insertDic", JSON.stringify(insertDic));
+
+
+        $.ajax({
+            url: "@Url.Action("AddNewUser", "Main")",
+            //url: "/Main/AddNewUser",
+            dataType: "json",
+            cache: false,
+            contentType: false,
+            processData: false,
+            data: form_data,
+            type: 'POST',
+            success: function (operationRef) {
+                if (operationRef.isOperated) {
+                    sweetAlert({ title: "Successfully added.", text: "Data has been added successfully", type: "success", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+                        window.location.reload();
+                        window.location.href = '@Url.Action("Login", "Main")';
+                    });
+                }
+                else {
+                    sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+                        // window.location.reload();
+                    });
+                }
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+
+    }
+
+    function GetInsertDataDic() {
+        var insertDic = {};
+        insertDic["USERNAME"] = inputUsername.value;
+        insertDic["CALLING_NAME"] = inputCallingName.value;
+        insertDic["GENDER"] = $("#optionGender").val();
+        insertDic["NAME_WITH_INITIALS"] = inputNameWithInitials.value;
+        insertDic["NAME_REPRESENTED_BY_INITIALS"] = inputNameForInitials.value;
+        insertDic["ROLL_ID"] = 3;
+        insertDic["DATE_OF_BIRTH"] = inputDateOfBirth.value;
+        insertDic["NIC"] = inputNic.value;
+        insertDic["PERMANENT_ADDRESS"] = inputPermenantAddress.value;
+        insertDic["MOBILE_NUMBER"] = inputPersonalMobile.value;
+        insertDic["EMAIL_ADDRESS"] = inputPersonalEmail.value;
+        insertDic["PASSWORD"] = inputPassWord.value;
+        return insertDic;
+    }
+</script>

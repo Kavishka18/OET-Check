@@ -1,0 +1,13 @@
+.contents {
+    border: 0px solid #999;
+    box-shadow: 1px 1px 10px rgba(1, 0.3, 0.1, 0.1);
+    background-color: rgba(128, 128, 128, 0.2);
+    /*color:white;*/
+}
+.ui-datepicker-calendar {
+    display: none;
+}
+.view-more{
+    cursor:pointer !important;
+    color:royalblue !important;
+}

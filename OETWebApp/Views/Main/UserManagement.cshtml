@@ -1,0 +1,635 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutDashBoard.cshtml";
+}
+
+
+<div class="row min-hgt-page">
+    <div class="col-md-12 pad-page-dashboard">
+        <div class="row">
+            <div class="col-md-12 pad-dash">
+                <div class="row">
+                    <div class="col-md-12 dash-inner main-nav-border">
+                        <div class="row">
+                            <div class="col-md-12">
+                                <h6>Event Management</h6>
+                            </div>
+                        </div>
+                        <div class="row">
+
+                            <div class="col-md-2 pad-dash">
+                                <button type="button" id="buttonViewData" class="btn btn-outline-danger w-100">View Users</button>
+                            </div>
+                            <div class="col-md-2 pad-dash">
+                                <button type="button" id="buttonAddNew" class="btn btn-outline-success w-100">Add New Users</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12 pad-dash">
+                <div class="row">
+                    <div class="col-md-12 dash-inner main-nav-border">
+                        <table id="tableMain" class="table table-striped table-bordered hover display" style="width:100%">
+                            <thead>
+                                <tr>
+
+                                    <th>ID</th>
+                                    <th>Created DTM</th>
+                                    <th>User Name</th>
+                                    <th>Calling Name</th>
+                                    <th>Gender</th>
+                                    <th>Mobile Number</th>
+                                    <th>Email Address</th>
+                                    <th></th>
+                                    <th></th>
+
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalAddElement" tabindex="-1" aria-labelledby="modalRequestDetailsLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header modal-header-success">
+                <h5 class="modal-title">Add Events</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body min-height-40 input-body">
+                <div class="row">
+                    <div class="col-md-12 pad-form-data">
+                        <div class="row mar-form-data">
+
+                            <div class="col-md-12 card-sec">
+                                <h5>Personal Details</h5>
+                                <hr />
+                                <div class="col-md-12 pad-form-data">
+                                    <div class="row mar-form-data">
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="inputUsername">Username</label>
+                                                <input id="inputUsername" value="" type="text" placeholder="Username" class="form-control input-md">
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="optionGender">Gender</label>
+                                                <select class="form-control selectpicker show-tick" id="optionGender">
+                                                    <option value="Male">Male</option>
+                                                    <option value="Female">Female</option>
+                                                </select>
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="inputNameWithInitials">Name with Initials</label>
+                                                <div class="input-group">
+                                                    <input id="inputNameWithInitials" value="" type="text" placeholder="Name with Initials" class="form-control input-md">
+
+                                                </div>
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="inputNameForInitials">Name Represented by Initials</label>
+                                                <div class="input-group">
+                                                    <input id="inputNameForInitials" value="" type="text" placeholder="Name Represented by Initials" class="form-control input-md">
+
+                                                </div>
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="inputCallingName">Calling Name</label>
+                                                <div class="input-group">
+                                                    <input id="inputCallingName" value="" type="text" placeholder="Calling Name" class="form-control input-md">
+                                                </div>
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="inputDateOfBirth">Date of Birth</label>
+                                                <input id="inputDateOfBirth" readonly value="" class="form-control datepicker " placeholder="Date of Birth" type="text">
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="inputNic">NIC</label>
+                                                <input id="inputNic" placeholder="NIC" value="" class="form-control" type="text">
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="inputPermenantAddress">Permanent Address</label>
+                                                <textarea id="inputPermenantAddress" rows="3" placeholder="Permanent Address" class="form-control input-md"></textarea>
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="inputPersonalMobile">Personal Mobile Number</label>
+                                                <input id="inputPersonalMobile" value="" name="perMobile" type="text" placeholder="Personal Mobile" class="form-control input-md">
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="inputPersonalEmail">Personal Email</label>
+                                                <input id="inputPersonalEmail" value="" type="text" placeholder="Personal Email" class="form-control input-md">
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data">
+                                            <div class="form-group">
+                                                <label for="optionUserType">Login Type</label>
+                                                <select class="form-control selectpicker show-tick" id="optionUserType">
+                                                    <option value="1">Admin</option>
+                                                    <option value="2">Oraganizer</option>
+                                                    <option value="3">User</option>
+                                                </select>
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data" id="upadatedPasswordOne">
+                                            <div class="form-group">
+                                                <label for="inputPersonalEmail">Password</label>
+                                                <input id="inputPassWord" value="" type="password" placeholder="PassWord" class="form-control input-md">
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4 pad-form-data" id="upadatedPasswordTwo">
+                                            <div class="form-group">
+                                                <label for="inputPersonalEmail">Re Enter Password</label>
+                                                <input id="inputPassWordNew" value="" type="password" placeholder="PassWord" class="form-control input-md">
+                                                <i class="red-color font-12">This field is required</i>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                       
+            </div>
+            <div class="modal-footer">
+                <input type="hidden" class="event-updated" id="inputEdited" />
+                <button id='buttonSubmit' class="btn btn-outline-success">Submit</button>
+                <button id='buttonEdit' class="btn btn-outline-success">Edit</button>
+                <button class="btn btn-outline-danger" data-dismiss="modal">Cancel</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalConfirmDelete" tabindex="-1" aria-labelledby="modalConfirmDeleteLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header modal-header-success">
+                <h5 class="modal-title">Confirmation of Delete</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body min-height-40">
+
+                <div class="row">
+                    <div class="col-md-12 pad-dash">
+                        <div class="row">
+                            <div class="col-md-12">
+                                Are you sure you want to remove this user from the system ?
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <input type="hidden" class="event-delete" />
+                <button id='buttonDeleteSubmit' class="btn btn-outline-success" data-dismiss="modal">Submit</button>
+                <button class="btn btn-outline-danger" data-dismiss="modal">Cancel</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <script id="core">
+            function OpenModal(modalName) {
+                $('#' + modalName).modal('show');
+            }
+
+            function CloseModal(modalName) {
+                $('#' + modalName).modal('hide');
+            }
+
+            function DisableEnableElements(element, isEnable) {
+                if (isEnable) {
+                    element.disabled = false;
+                    element.style.opacity = '1';
+                }
+                else {
+                    element.disabled = true;
+                    element.style.opacity = '0.5';
+                }
+            }
+
+            function isNormalInteger(str) {
+                return parseFloat(str) === str >>> 0;
+            }
+
+            function isIntegerValue(str) {
+                return /^\d+$/.test(str);
+            }
+
+            function IsValidNumber(givenNumber) {
+                var enteredNumber = givenNumber;
+                if (/^\d+$/.test(enteredNumber)) {
+                    if (enteredNumber.length == 10) {
+                        if (enteredNumber.substring(0, 2) == "07") {
+                            return true;
+                        }
+                        else {
+                            return false;
+                        }
+                    }
+                    else {
+                        return false;
+                    }
+                }
+                return false;
+            }
+
+        </script>
+
+        <script id="sriptAdd">
+            $('.datepicker').datepicker({
+                format: 'yyyy/mm/dd',
+            });
+
+            var updateType = "";
+            $("#buttonAddNew").click(function () {
+                // $('.input-body').find('input:text').val('');
+                var d = new Date();
+                var dateString = d.getFullYear() + "/" + ('0' + (d.getMonth() + 1)).slice(-2) + "/" + ('0' + d.getDate()).slice(-2);
+               // inputEventTicketOpenDay.value = dateString;
+
+              //  inputEventTicketCloseDay.value = dateString;
+              //  inputEventHoldingDay.value = dateString;
+                updateType = "ADD";
+                DisableEnableElements(inputUsername, true);
+                // DisableEnableElements(buttonEdit, true);
+                OpenModal("modalAddElement");
+                // DisableEnableElements(buttonEdit, true);
+                $("#buttonEdit").hide();
+                $("#inputEdited").hide();
+            });
+            
+
+    $('#buttonSubmit').click(function () {
+        AddNewUser();
+    });
+
+
+    function AddNewUser() {
+        var form_data = new FormData();
+        var insertDic = GetInsertDataDic();
+        form_data.append("insertDic", JSON.stringify(insertDic));
+
+
+        $.ajax({
+            url: "@Url.Action("AddNewUser", "Main")",
+            //url: "/Main/AddNewUser",
+            dataType: "json",
+            cache: false,
+            contentType: false,
+            processData: false,
+            data: form_data,
+            type: 'POST',
+            success: function (operationRef) {
+                if (operationRef.isOperated) {
+                    sweetAlert({ title: "Successfully added.", text: "Data has been added successfully", type: "success", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+                        window.location.reload();
+                    });
+                }
+                else {
+                    sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+                        // window.location.reload();
+                    });
+                }
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+
+    }
+
+    function GetInsertDataDic() {
+        var insertDic = {};
+        insertDic["USERNAME"] = inputUsername.value;
+        insertDic["CALLING_NAME"] = inputCallingName.value;
+        insertDic["GENDER"] = $("#optionGender").val();
+        insertDic["NAME_WITH_INITIALS"] = inputNameWithInitials.value;
+        insertDic["NAME_REPRESENTED_BY_INITIALS"] = inputNameForInitials.value;
+        insertDic["ROLL_ID"] = $("#optionUserType").val();;
+        insertDic["DATE_OF_BIRTH"] = inputDateOfBirth.value;
+        insertDic["NIC"] = inputNic.value;
+        insertDic["PERMANENT_ADDRESS"] = inputPermenantAddress.value;
+        insertDic["MOBILE_NUMBER"] = inputPersonalMobile.value;
+        insertDic["EMAIL_ADDRESS"] = inputPersonalEmail.value;
+        insertDic["PASSWORD"] = inputPassWord.value;
+        return insertDic;
+    }
+
+
+
+        $('#buttonViewData').click(function () {
+
+            ViewEvents();
+        });
+        var dataTableMain;
+        var reportName = "Event List";
+        function ViewEvents() {
+
+
+            jQuery.ajax({
+                type: "POST",
+                url: "@Url.Action("LoadAllUsers", "Main")",
+                dataType: "json",
+                data: {},
+                success: function (operationRef) {
+                    if (operationRef.isOperated) {
+                        var dataList = operationRef.dataStack;
+                        console.log(dataList);
+
+
+                        if (dataTableMain != null) {
+                            dataTableMain.destroy();
+                        }
+                        dataTableMain = $('#tableMain').DataTable({
+                            "data": dataList,
+                            "columns": [
+
+                                { "data": "ID" },
+                                { "data": "CREATED_DTM" },
+                                { "data": "USERNAME" },
+                                { "data": "CALLING_NAME" },
+                                { "data": "GENDER" },
+                                { "data": "MOBILE_NUMBER" },
+                                { "data": "EMAIL_ADDRESS" },
+                               
+
+                                {
+                                    "data": "EDIT", "createdCell": function (td, cellData, rowData, row, col) {
+                                        if (cellData != "N/A") {
+                                            $(td).addClass('icon-edit-data');
+                                        }
+                                    }
+                                }
+                                ,
+                                {
+                                    "data": "DELETE", "createdCell": function (td, cellData, rowData, row, col) {
+                                        if (cellData != "N/A") {
+                                            $(td).addClass('icon-delete-data');
+                                        }
+                                    }
+                                }
+
+
+
+                            ],
+                            dom: 'Bfrtip',
+                            buttons: [
+                                {
+                                    extend: 'copy',
+                                    title: reportName
+                                },
+                                'csv',
+                                {
+                                    extend: 'excel',
+                                    title: reportName
+                                },
+                                {
+                                    extend: 'pdf',
+                                    title: reportName
+                                },
+                                {
+                                    extend: 'print',
+                                    title: reportName
+                                }
+                            ]
+                        });
+
+
+                    }
+                    else {
+                        sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                        });
+                    }
+
+                },
+                failure: function (errMsg) {
+                    alert(errMsg);
+                }
+            });
+
+        }
+
+        </script>
+        <script id="Delete">
+            $('#tableMain tbody').on('click', '.icon-delete-data', function () {
+                var selectedRow = $(this).closest('tr').index();
+                var selectedColumn = $(this).index('#tableMain tbody tr:eq(' + selectedRow + ') td');
+                var userId = tableMain.rows[selectedRow + 1].cells[0].innerText;
+                console.log(userId);
+                $(".event-delete").val(userId);
+                OpenModal("modalConfirmDelete");
+            });
+
+            $('#buttonDeleteSubmit').click(function () {
+                var userId = $(".event-delete").val();
+                jQuery.ajax(
+                    {
+
+                        type: "POST",
+                        url: "@Url.Action("UserTerminationRequested", "Main")",
+                        dataType: "json",
+                        data: { userId: userId },
+
+                        success: function (operationRef) {
+                            if (operationRef.isOperated) {
+
+                                swal({ title: "Success !", text: "User has been removed successfully.", type: "success", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+                                    window.location.reload();
+                                });
+                            }
+                            else {
+                                swal({ title: "Error !", text: operationRef.errorShow + " , " + operationRef.errorMessage, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                                });
+                            }
+                        },
+                        failure: function (errMsg) {
+                            alert(errMsg);
+                        }
+                    });
+            });
+
+
+            $('#tableMain tbody').on('click', '.icon-edit-data', function () {
+                var selectedRow = $(this).closest('tr').index();
+                var selectedColumn = $(this).index('#tableMain tbody tr:eq(' + selectedRow + ') td');
+                var userId = tableMain.rows[selectedRow + 1].cells[0].innerText;
+                console.log(userId);
+                $("#inputEdited").val(userId);
+
+                UpdateUserDataRequested(userId);
+            });
+                function UpdateUserDataRequested(userId) {
+
+
+                    jQuery.ajax(
+                        {
+
+                            type: "POST",
+                            url: "@Url.Action("UpdateUserDataRequested", "Main")",
+                            dataType: "json",
+                            data: { userId: userId },
+
+                            success: function (operationRef) {
+                                if (operationRef.isOperated) {
+                                    DisableEnableElements(inputUsername, false);
+                                    var insertDic = operationRef.dataStack;
+
+                                    //console.log(insertDic);
+
+                                                // console.log(userDic);
+                                    SetUserDetails(insertDic);
+
+                                    OpenModal("modalAddElement");
+
+                                    $("#buttonEdit").show();
+                                    $("#buttonSubmit").hide();
+                                    $("#inputEdited").show();
+                                    $("#upadatedPasswordTwo").hide();
+                                    $("#upadatedPasswordOne").hide();
+
+                                }
+                                else {
+                                    swal({ title: "Error !", text: operationRef.errorShow + " , " + operationRef.errorMessage, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                                    });
+                                }
+                            },
+                            failure: function (errMsg) {
+                                alert(errMsg);
+                            }
+                        });
+            }
+
+            function SetUserDetails(insertDic) {
+
+                console.log(insertDic);
+                inputEdited.value = insertDic[0]["ID"];
+                inputUsername.value = insertDic[0]["USERNAME"];
+                inputCallingName.value = insertDic[0]["CALLING_NAME"];
+                inputNameWithInitials.value = insertDic[0]["NAME_WITH_INITIALS"];
+                inputNameForInitials.value = insertDic[0]["NAME_REPRESENTED_BY_INITIALS"];
+                inputDateOfBirth.value = insertDic[0]["DATE_OF_BIRTH"];
+                inputNic.value = insertDic[0]["NIC"];
+                inputPermenantAddress.value = insertDic[0]["PERMANENT_ADDRESS"];
+                inputPersonalMobile.value = insertDic[0]["MOBILE_NUMBER"];
+                inputPersonalEmail.value = insertDic[0]["EMAIL_ADDRESS"];
+                inputPassWord.value = insertDic[0]["PASSWORD"];
+                $("#optionGender").val(insertDic[0]["GENDER"]);
+                $('#optionEvenoptionGendertLocation').selectpicker('refresh');
+                $("#optionUserType").val(insertDic[0]["ROLL_ID"]);
+                $('#optionUserType').selectpicker('refresh');
+            }
+
+
+    $('#buttonEdit').click(function () {
+        UpdatedUserData();
+    });
+
+
+    function UpdatedUserData() {
+        var form_data = new FormData();
+        var insertDic = GetUpdatedDataDic();
+        form_data.append("insertDic", JSON.stringify(insertDic));
+
+
+        $.ajax({
+            url: "@Url.Action("UserDataEdited", "Main")",
+            dataType: "json",
+            cache: false,
+            contentType: false,
+            processData: false,
+            data: form_data,
+            type: 'POST',
+            success: function (operationRef) {
+                if (operationRef.isOperated) {
+                    sweetAlert({ title: "Successfully added.", text: "Data has been added successfully", type: "success", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+                        window.location.reload();
+                    });
+                }
+                else {
+                    sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+                        // window.location.reload();
+                    });
+                }
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+
+    }
+
+    function GetUpdatedDataDic() {
+        var insertDic = {};
+        insertDic["ID"] = inputEdited.value;
+        insertDic["USERNAME"] = inputUsername.value;
+        insertDic["CALLING_NAME"] = inputCallingName.value;
+        insertDic["GENDER"] = $("#optionGender").val();
+        insertDic["NAME_WITH_INITIALS"] = inputNameWithInitials.value;
+        insertDic["NAME_REPRESENTED_BY_INITIALS"] = inputNameForInitials.value;
+        insertDic["ROLL_ID"] = $("#optionUserType").val();;
+        insertDic["DATE_OF_BIRTH"] = inputDateOfBirth.value;
+        insertDic["NIC"] = inputNic.value;
+        insertDic["PERMANENT_ADDRESS"] = inputPermenantAddress.value;
+        insertDic["MOBILE_NUMBER"] = inputPersonalMobile.value;
+        insertDic["EMAIL_ADDRESS"] = inputPersonalEmail.value;
+        insertDic["PASSWORD"] = inputPassWord.value;
+        return insertDic;
+    }
+
+
+
+        </script>
+

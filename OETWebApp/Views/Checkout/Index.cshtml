@@ -1,0 +1,43 @@
+﻿<div class="container mt-5">
+
+        <button type="button" id="checkout-button" class="btn btn-primary w-100">Checkout</button>
+ 
+</div>
+
+<div id="qrResult" class="mt-4 text-center"></div>
+
+<script src="https://js.stripe.com/v3/"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+    var stripe = Stripe('pk_test_51S3cGaLyIcVwpOFy3RJ01k0cQPF3uQHGb49EE4CibWBucvctiH4lGpLoRFMM73OvaHkIqhML4ZiahrvKBe7847kw001aywxlyI'); // Replace with your publishable key
+
+    $("#checkout-button").on("click", function () {
+        var data = {
+            // productName: $("#productName").val(),
+            // productDescription: $("#productDescription").val(),
+            // amount: parseInt($("#amount").val()), // amount in cents
+            // currency: $("#currency").val()
+
+            productName: "Demo Product",
+            productDescription: "This is a test product",
+            amount: 2000,  // amount in cents = $20.00
+            currency: "usd"
+        };
+
+        $.ajax({
+          
+            url: "@Url.Action("CreateCheckoutSession", "Checkout")",
+            type: "POST",
+            contentType: "application/json",
+            data: JSON.stringify(data),
+            success: function (session) {
+                stripe.redirectToCheckout({ sessionId: session.sessionId });
+            },
+            error: function (xhr, status, error) {
+                console.error("Error:", error);
+                alert("Payment could not be processed. Check console for details.");
+            }
+        });
+    });
+</script>

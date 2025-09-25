@@ -1,0 +1,131 @@
+﻿body {
+    margin: 0;
+    font-family: "Noto Sans Sinhala", sans-serif;
+    font-size: 14px;
+}
+
+.sheet-outer {
+    margin: 0;
+}
+
+.sheet {
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+    box-sizing: border-box;
+    page-break-after: always;
+    margin-left: 100px;
+}
+
+.input-font {
+    font-size: 22px;
+}
+
+p {
+    margin: 0;
+}
+
+@media screen {
+    body {
+        background: #ffffff;
+    }
+
+    .sheet {
+        background: white;
+        box-shadow: 0 .5mm 2mm rgba(0,0,0,.3);
+        margin-left: 100px;
+        /*margin: 5mm auto;*/
+    }
+}
+
+.sheet-outer.paymentReport .sheet {
+    width: 11.5in;
+    height: 7in;
+}
+
+.padding-5mm {
+    padding: 1mm;
+}
+
+@page {
+    size: 12in 15in;
+    margin: 0;
+}
+
+@media print {
+    .sheet-outer.paymentReport, .sheet-outer.A4.portrait {
+        width: 12in;
+        height: 15in;
+    }
+}
+
+.logo-image {
+    height: 40px;
+}
+
+.header-title {
+    padding: 0;
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.header-title-sub {
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.pad-table {
+    width: 100%;
+    padding: 5px 10px;
+}
+
+.font-12 {
+    font-size: 14px;
+}
+
+.font-11 {
+    font-size: 12px;
+}
+
+.curly {
+    font-size: 82px;
+    line-height: 45px;
+    vertical-align: middle;
+}
+
+.signature-font {
+    font-size: 18px !important;
+}
+
+.mar-bottom-title {
+    margin-bottom: 120px !important;
+}
+
+.title {
+    font-size: 32px;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bolder;
+}
+
+p {
+    font-size: 17px;
+}
+
+    p.main {
+        font-size: 20px !important;
+    }
+
+.title-main {
+    font-size: 22px !important;
+}
+
+.title-main-tamil {
+    font-size: 20px !important;
+}
+
+.space-r {
+    padding-right: 0px;
+}

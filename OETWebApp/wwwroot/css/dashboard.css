@@ -1,0 +1,422 @@
+﻿
+/*chart style*/
+
+.roundedd {
+    box-shadow: 0 7px 25px rgba(0, 0, 0, 0.08);
+    border-radius: 20px;
+}
+
+.chartBoxbar {
+    position: relative;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 5px;
+    box-shadow: 0 7px 25px rgba(0, 0, 0, 0.08);
+    border-radius: 20px;
+    width: 100%;
+    /* background-color: var(--grey); */
+}
+.card-inf{
+    z-index: 1 !important;
+}
+
+.card-small {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    margin: auto;
+    text-align: center;
+    font-family: arial;
+    border-radius: 20px;
+}
+
+.card-panel {
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 6px 10px rgba(0,0,0,.08), 0 0 6px rgba(0,0,0,.05);
+    transition: .3s transform cubic-bezier(.155,1.105,.295,1.12),.3s box-shadow,.3s -webkit-transform cubic-bezier(.155,1.105,.295,1.12);
+    font-family: arial;
+    cursor: pointer;
+    text-align: center;
+    background-size: cover;
+    min-height: 70px;
+}
+
+.packer {
+    padding: 5px !important;
+}
+
+.packer-img {
+    max-height: 90px;
+    max-width: 150px;
+}
+
+.fin-image {
+    max-height: 150px;
+    max-width: 160px;
+}
+
+.a-link {
+    text-decoration: none !important;
+    color: inherit !important;
+}
+
+.cat-card {
+    padding: 0px !important;
+    border-radius: 1px !important;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+    .card-link:hover {
+        text-decoration: none;
+        color: black;
+    }
+
+.card-panel:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(0,0,0,.12), 0 4px 8px rgba(0,0,0,.06);
+}
+
+ion-icon {
+    color: gray;
+    opacity: 0.8;
+    font-size: 35px;
+}
+
+.card-sub {
+    background: linear-gradient(to bottom, rgba(169, 169, 169, 0.5), #ffffff);
+}
+
+    .card-sub:hover {
+        background: linear-gradient(to bottom, rgba(100, 100, 100, 0.5), #ffffff);
+    }
+/*chart style*/
+
+
+/*calander style*/
+@import url('http://fonts.googleapis.com/css?family=Source+Sans+Pro:200,600,900|Open+Sans+Condensed:300,300italic,700&subset=latin,latin-ext');
+
+.ul, .li {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font: inherit;
+    vertical-align: baseline;
+    text-decoration: none;
+    list-style: none;
+}
+
+.anim04c {
+    -webkit-transition: all .4s cubic-bezier(.5, .35, .15, 1.4);
+    transition: all .4s cubic-bezier(.5, .35, .15, 1.4);
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.caland {
+    z-index: 0;
+}
+
+.outer {
+    position: relative;
+    top: 50%;
+    z-index: 1;
+    -webkit-transform: translateY(-50%);
+    -moz-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.signboard {
+    width: 101px;
+    height: 100px;
+    margin: auto;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.front {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 3;
+    background: #789461;
+    text-align: center;
+}
+
+.right {
+    position: absolute;
+    right: 0;
+    z-index: 2;
+    -webkit-transform: rotate(-10deg) translate(7px, 8px);
+    -moz-transform: rotate(-10deg) translate(7px, 8px);
+    -ms-transform: rotate(-10deg) translate(7px, 8px);
+    -o-transform: rotate(-10deg) translate(7px, 8px);
+    transform: rotate(-10deg) translate(7px, 8px);
+    background: #50623A;
+}
+
+.left {
+    position: absolute;
+    left: 0;
+    z-index: 1;
+    -webkit-transform: rotate(5deg) translate(-4px, 4px);
+    -moz-transform: rotate(5deg) translate(-4px, 4px);
+    -ms-transform: rotate(5deg) translate(-4px, 4px);
+    -o-transform: rotate(5deg) translate(-4px, 4px);
+    transform: rotate(5deg) translate(-4px, 4px);
+    background: #294B29;
+}
+
+.date2 {
+    color: #789461;
+}
+
+.day2 {
+    color: #50623A;
+}
+
+.month2 {
+    color: #294B29;
+}
+
+/*.year {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    font-size: 14px;
+    line-height: 30px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 0;
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+    color: #294B29;
+}*/
+
+/*.outer:hover .inner {
+    -webkit-transform: rotate(0) translate(0);
+    -moz-transform: rotate(0) translate(0);
+    -ms-transform: rotate(0) translate(0);
+    -o-transform: rotate(0) translate(0);
+    transform: rotate(0) translate(0);
+}*/
+
+/*comented above set and replace active with hover*/
+.outer:hover .inner {
+    -webkit-transform: rotate(0) translate(0) scale(0.9);
+    -moz-transform: rotate(0) translate(0) scale(0.9);
+    -ms-transform: rotate(0) translate(0) scale(0.9);
+    -o-transform: rotate(0) translate(0) scale(0.9);
+    transform: rotate(0) translate(0) scale(0.9);
+}
+
+.outer:hover .front .date {
+    transform: scale(2);
+    -webkit-transform: scale(2);
+    -moz-transform: scale(2);
+    -ms-transform: scale(2);
+}
+
+.outer:hover .front .day,
+.outer:hover .front .month {
+    visibility: hidden;
+    opacity: 0;
+    -webkit-transform: scale(0);
+    -moz-transform: scale(0);
+    -ms-transform: scale(0);
+    -o-transform: scale(0);
+    transform: scale(0);
+}
+
+.outer:hover .right {
+    -webkit-transform: rotate(-5deg) translateX(80px) scale(0.9);
+    -moz-transform: rotate(-5deg) translateX(80px) scale(0.9);
+    -ms-transform: rotate(-5deg) translateX(80px) scale(0.9);
+    -o-transform: rotate(-5deg) translateX(80px) scale(0.9);
+    transform: rotate(-5deg) translateX(80px) scale(0.9);
+}
+
+.outer:hover .left {
+    -webkit-transform: rotate(5deg) translateX(-80px) scale(0.9);
+    -moz-transform: rotate(5deg) translateX(-80px) scale(0.9);
+    -ms-transform: rotate(5deg) translateX(-80px) scale(0.9);
+    -o-transform: rotate(5deg) translateX(-80px) scale(0.9);
+    transform: rotate(5deg) translateX(-80px) scale(0.9);
+}
+
+.outer:hover .calendarMain {
+    transform: scale(1.8);
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transform: scale(1.8);
+    opacity: 0;
+    visibility: hidden;
+    -moz-transform: scale(1.8);
+    opacity: 0;
+    visibility: hidden;
+    -ms-transform: scale(1.8);
+    opacity: 0;
+    visibility: hidden;
+}
+
+.outer:hover .clock {
+    transform: scale(1.4);
+    opacity: 1;
+    visibility: visible;
+    -webkit-transform: scale(1.4);
+    opacity: 1;
+    visibility: visible;
+    -moz-transform: scale(1.4);
+    opacity: 1;
+    visibility: visible;
+    -ms-transform: scale(1.4);
+    opacity: 1;
+    visibility: visible;
+}
+
+.outer:hover .calendarNormal {
+    bottom: -30px;
+    opacity: 1;
+    visibility: visible;
+}
+
+.outer:hover .year {
+    top: -30px;
+    opacity: 1;
+    visibility: visible;
+    letter-spacing: 3px;
+}
+
+.calendarMain {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    opacity: 1;
+}
+
+.month,
+.day {
+    font-size: 10px;
+    line-height: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.date {
+    font-size: 40px;
+    line-height: 40px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.clock {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    font-size: 40px;
+    line-height: 100px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.calendarNormal {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    font-size: 14px;
+    line-height: 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+}
+
+
+/*calander style*/
+
+
+/*start new update style*/
+
+.rounded-4 {
+    border-radius: 15px !important;
+}
+
+.result-card {
+    display: none; /* Hide result cards by default */
+}
+
+img {
+    width: 135px;
+}
+
+p {
+    text-align: center;
+}
+
+.menu-card {
+    cursor: pointer;
+    height: auto;
+}
+
+    .menu-card:hover {
+        background-color: black;
+        color: white;
+    }
+
+
+
+.r-card {
+    cursor: pointer;
+    height: 125px;
+    animation: fadeIn 2.5s;
+}
+
+    .r-card:hover {
+        border: solid 1px;
+        border-color: black;
+    }
+
+
+
+.result {
+    display: none;
+}
+
+
+.rounded-modal .modal-content {
+    border-radius: 20px !important; /* Adjust the value as needed */
+}
+
+.btn:focus {
+    outline: none;
+    box-shadow: none; /* Remove the border and box-shadow when button is focused */
+}
+
+
+/*end new update style*/
+
+
+

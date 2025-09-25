@@ -1,0 +1,121 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutDashBoard.cshtml";
+}
+
+<div class="row min-hgt-page">
+    <div class="col-md-12 pad-page-dashboard">
+
+        <div class="row">
+            <div class="col-md-12 dash-inner main-nav-border">
+                <div class="row">
+                    <div class="col-md-12">
+                        <h6>Solved Event Ticket History</h6>
+                    </div>
+
+                </div>
+
+                <div class="row">
+                    <div class="col-md-12 pad-dash">
+                        <div class="row">
+                            <div class="col-md-12 dash-inner main-nav-border">
+                                <table id="tableMain" class="table table-striped table-bordered hover display" style="width:100%">
+                                    <thead>
+                                        <tr>
+
+                                            <th>Ticket ID</th>
+                                            <th>Created DTM</th>
+                                            <th>Eticket Ownear</th>
+                                            <th>Event Name</th>
+                                            <th>Number of Tickets</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+       
+    </div>
+</div>
+
+<script>
+
+
+
+   ViewEvents();
+
+    var dataTableMain;
+    var reportName = "Event List";
+    function ViewEvents() {
+
+
+        jQuery.ajax({
+            type: "POST",
+            url: "@Url.Action("LoadAllSoledTicketData", "Event")",
+            dataType: "json",
+            data: {},
+            success: function (operationRef) {
+                if (operationRef.isOperated) {
+                    var dataList = operationRef.dataStack;
+                    console.log(dataList);
+
+
+                    if (dataTableMain != null) {
+                        dataTableMain.destroy();
+                    }
+                    dataTableMain = $('#tableMain').DataTable({
+                        "data": dataList,
+                        "columns": [
+
+                            { "data": "EVENT_ID" },
+                            { "data": "CREATED_DTM" },
+                            { "data": "CREATED_BY_NAME" },
+                             { "data": "EVENT_NAME" },
+                              { "data": "EVENT_TICKET_SIZE" }
+                            
+                        ],
+                        dom: 'Bfrtip',
+                        buttons: [
+                            {
+                                extend: 'copy',
+                                title: reportName
+                            },
+                            'csv',
+                            {
+                                extend: 'excel',
+                                title: reportName
+                            },
+                            {
+                                extend: 'pdf',
+                                title: reportName
+                            },
+                            {
+                                extend: 'print',
+                                title: reportName
+                            }
+                        ]
+                    });
+
+
+                }
+                else {
+                    sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+
+    }
+
+</script>

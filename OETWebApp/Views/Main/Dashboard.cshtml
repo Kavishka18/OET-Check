@@ -1,0 +1,495 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutDashBoard.cshtml";
+}
+
+<div class="row min-hgt-page">
+    <div class="col-md-12 pad-page-dashboard">
+
+        <div class="row">
+            <div class="col-md-12 dash-inner main-nav-border">
+                <div class="row">
+                    <div class="col-md-12">
+                        <h6>Events Locations</h6>
+                    </div>
+
+                </div>
+
+                <div class="row">
+                    <div class="col-md-3 pad-dash">
+                        <select id="optionEventLocation" data-actions-box="true" data-selected-text-format="count" data-live-search="true" class="selectpicker form-control show-tick custom-select">
+                        </select>
+                    </div>
+                    <div class="col-md-2 pad-dash">
+                        <input type="text" readonly class="form-control datepicker" id="inputStartDate" placeholder="Start">
+                    </div>
+                    <div class="col-md-2 pad-dash">
+                        <input type="text" readonly class="form-control datepicker" id="inputEndDate" placeholder="End">
+                    </div>
+                    <div class="col-md-2 pad-dash">
+                        <select id="optionEvent"multiple ="true" data-selected-text-format="count" data-live-search="true" class="selectpicker form-control show-tick custom-select">
+                            
+                        </select>
+                    </div>
+                    <div class="col-md-2 pad-dash">
+                        <select id="optionSubEvent" data-actions-box="true" data-selected-text-format="count" data-live-search="true" class="selectpicker form-control show-tick custom-select">
+                        </select>
+                    </div>
+
+                    <div class="col-md-2 pad-dash">
+                        <button type="button" id="buttonViewData" class="btn btn-outline-info w-100">View Events</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="row">
+            <div class="col-md-12 pad-dash">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-12 pad-dash">
+                                <div class="row" id="eventCards">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<script id="scriptMain">
+
+    $("#eventCards").empty();
+    $("#eventCards").html("");
+
+    $('.datepicker').datepicker({
+        format: 'yyyy/mm/dd',
+    });
+
+    $(document).ready(function () {
+
+       
+
+        var d = new Date();
+        var dateString = d.getFullYear() + "/" + ('0' + (d.getMonth() + 1)).slice(-2) + "/" + ('0' + d.getDate()).slice(-2);
+        var firstDayString = d.getFullYear() + "/" + ('0' + (d.getMonth() + 1)).slice(-2) + "/" + ('0' + '1').slice(-2);
+        inputStartDate.value = firstDayString;
+        inputEndDate.value = dateString;
+        reportName = "Viewing Details";
+      
+        LoadAllEventData();
+
+    });
+
+
+    function LoadAllEventData(){
+        jQuery.ajax({
+            type: "POST",
+            url: "@Url.Action("LoadAllEventData", "Main")",
+            dataType: "json",
+            data: {
+            },
+
+            success: function (operationRef) {
+                //console.log(operationRef);
+                if (operationRef.isOperated) {
+
+                    $("#eventCards").empty();
+                    $("#eventCards").html("");
+                   
+                    var dataList = operationRef.dataStack;
+                    //console.log(dataList);
+                   
+
+                    dataList.forEach(function (element) {
+
+                        var card = `
+                                    <div class="col-md-3 pad-dash d-flex">
+                                        <div class="row w-100">
+                                            <div class="col-md-12 card-sec border-radius-15">
+                                                <div class="row">
+                                                        <div class="col-md-12 text-center">
+                                                                    <h6 class="text-center">${element['EVEN_ORAGINSER_NAME']}</h6>
+                                                        </div>
+                                                </div>
+                                                    <hr class="mar-bottom-8" />
+                                                <div class="row">
+                                                    <div class="col-md-12 text-center">
+                                                            <h6 class="text-center">${element['EVENT_NAME']}</h6>
+                                                    </div>
+                                                </div>
+                                                    <hr class="mar-bottom-8" />
+                                                    <div class="row">
+                                                        <div class="col-md-12 text-center">
+                                                                    <h6 class="text-center">${element['EVENT_DESCRIPTION']}</h6>
+                                                        </div>
+                                                    </div>
+                                                        <hr class="mar-bottom-8" />
+                                               
+                                                <hr class="mar-bottom-8" />
+                                               
+                                                <hr />
+
+                                                <div class="row">
+                                                    <div class="col-md-12">
+                                                            <img src="${element['IMAGE_NAME']}" class="w-100" />
+                                                    </div>
+                                                </div>
+                                                     <hr class="mar-bottom-8" />
+
+                                                <div class="row">
+                                                    <div class="col-md-12 text-center">
+                                                         <h6 class="text-center"> Remaining Tickets : ${element['EVENT_TICKET_SIZE']} </h6>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-md-12 text-center">
+                                                         <h6 class="text-center"> Per Ticket Price : ${element['EVENT_TICKET_PRICE']} </h6>
+                                                    </div>
+                                                </div>
+                                                     <div class="row">
+                                                        <div class="col-md-12 text-center">
+                                                                 <h6 class="text-center"> Event Location: ${element['EVENT_ADDRESS']} </h6>
+                                                        </div>
+                                                    </div>
+                                                        <div class="row">
+                                                            <div class="col-md-12 text-center">
+                                                                         <h6 class="text-center"> Event Date: ${element['EVENT_HELD_DATE']} </h6>
+                                                            </div>
+                                                        </div>
+                                                         <div class="row">
+                                                            <div class="col-md-12 text-center">
+                                                                 <button type="button" 
+                                                                        class="btn btn-primary add-to-cart"
+                                                                        data-id="${element['EVENT_ID']}"
+                                                                        data-name="${element['EVENT_NAME']}"
+                                                                        data-ticket-size="${element['EVENT_TICKET_SIZE']}"
+                                                                        data-price="${element['EVENT_TICKET_PRICE']}">
+                                                                    <i class="bi bi-cart-plus"></i> Add To Cart
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                `;
+
+                        // Append to a container (example: #eventCards)
+                        $("#eventCards").append(card);
+                    });
+                    
+                }
+                else {
+                    sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+    }
+
+
+
+    $('#buttonViewData').click(function () {
+        //loadEvents();
+        ViewData();
+    });
+
+    function ViewData() {
+        jQuery.ajax({
+            type: "POST",
+            url: "@Url.Action("LoadSearchingEventData", "Main")",
+            dataType: "json",
+            data: { startDate: inputStartDate.value, endDate: inputEndDate.value, eventLocationId: $("#optionEventLocation").val(), subEventId: $("#optionSubEvent").val() },
+            success: function (operationRef) {
+                if (operationRef.isOperated) {
+
+                    $("#eventCards").empty();
+                    $("#eventCards").html("");
+                    var dataList = operationRef.dataStack;
+                   
+                    console.log(dataList);
+                    dataList.forEach(function (element) {
+
+
+                        var card = `
+                                        <div class="col-md-3 pad-dash d-flex">
+                                            <div class="row w-100">
+                                                <div class="col-md-12 card-sec border-radius-15">
+                                                    <div class="row">
+                                                            <div class="col-md-12 text-center">
+                                                                        <h6 class="text-center">${element['EVEN_ORAGINSER_NAME']}</h6>
+                                                            </div>
+                                                    </div>
+                                                        <hr class="mar-bottom-8" />
+                                                    <div class="row">
+                                                        <div class="col-md-12 text-center">
+                                                                <h6 class="text-center">${element['EVENT_NAME']}</h6>
+                                                        </div>
+                                                    </div>
+                                                        <hr class="mar-bottom-8" />
+                                                        <div class="row">
+                                                            <div class="col-md-12 text-center">
+                                                                        <h6 class="text-center">${element['EVENT_DESCRIPTION']}</h6>
+                                                            </div>
+                                                        </div>
+                                                            <hr class="mar-bottom-8" />
+
+                                                    <hr class="mar-bottom-8" />
+
+                                                    <hr />
+
+                                                    <div class="row">
+                                                        <div class="col-md-12">
+                                                                <img src="${element['IMAGE_NAME']}" class="w-100" />
+                                                        </div>
+                                                    </div>
+                                                         <hr class="mar-bottom-8" />
+
+                                                    <div class="row">
+                                                        <div class="col-md-12 text-center">
+                                                             <h6 class="text-center"> Remaining Tickets : ${element['EVENT_TICKET_SIZE']} </h6>
+                                                        </div>
+                                                    </div>
+                                                     <div class="row">
+                                                    <div class="col-md-12 text-center">
+                                                         <h6 class="text-center"> Per Ticket Price : ${element['EVENT_TICKET_PRICE']} </h6>
+                                                    </div>
+                                                    </div>
+                                                         <div class="row">
+                                                            <div class="col-md-12 text-center">
+                                                                     <h6 class="text-center"> Event Location: ${element['EVENT_ADDRESS']} </h6>
+                                                            </div>
+                                                        </div>
+                                                            <div class="row">
+                                                                <div class="col-md-12 text-center">
+                                                                             <h6 class="text-center"> Event Date: ${element['EVENT_HELD_DATE']} </h6>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                            <div class="col-md-12 text-center">
+                                                                <button type="button" 
+                                                                        class="btn btn-primary add-to-cart"
+                                                                        data-id="${element['EVENT_ID']}"
+                                                                        data-name="${element['EVENT_NAME']}"
+                                                                        data-ticket-size="${element['EVENT_TICKET_SIZE']}"
+                                                                        data-price="${element['EVENT_TICKET_PRICE']}">
+                                                                    <i class="bi bi-cart-plus"></i> Add To Cart
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    `;
+
+                        // Append to a container (example: #eventCards)
+                        $("#eventCards").append(card);
+                    });
+
+                }
+                else {
+                    sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+    }
+
+    $(document).on("click", ".add-to-cart", function () {
+        let eventId = $(this).data("id");
+        let name = $(this).data("name");
+        let date = $(this).data("date");
+        let price = $(this).data("price");
+        let ticket = $(this).data("ticket-size");
+        let imageUrl = $(this).data("location"); // temp
+
+        jQuery.ajax({
+            type: "POST",
+            url: "@Url.Action("Add", "Payment")",
+            dataType: "json",
+            data: {
+                 id: eventId,
+                 name: name,
+                 price: price,
+                 imageUrl: imageUrl
+            },
+
+            success: function (operationRef) {
+                
+                if (operationRef.isOperated) {
+                    //console.log(isOperated);
+                   //alert("Added to cart!");
+                   window.location.href = '@Url.Action("Cart", "Payment")';
+                    
+                }
+                else {
+                    sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+    });
+
+
+
+
+    $('#optionEventLocation').on('show.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+        if ($('#optionEventLocation option').length == 0) {
+            $('#optionEventLocation').empty();
+            LoadEventLocations();
+        }
+
+    });
+
+    function LoadEventLocations() {
+        jQuery.ajax({
+            type: "POST",
+            url: "@Url.Action("LoadEventLocationsRequest", "Main")",
+            dataType: "json",
+            data: {},
+            success: function (operationRef) {
+                if (operationRef.isOperated) {
+                    var dataList = operationRef.dataStack;
+
+                    console.log(dataList);
+
+                    dataList.forEach(function (element) {
+                        var opt = document.createElement('option');
+                        opt.textContent = element["LOCATION"];
+                        opt.value = element["LOCATION_ID"];
+
+                        $('#optionEventLocation').append(opt);
+                    });
+                    $('#optionEventLocation').selectpicker('refresh');
+
+                }
+                else {
+                    swal({ title: "Error !", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+
+       
+    }
+
+    $('#optionEvent').on('show.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+        if ($('#optionEvent option').length == 0) {
+            $('#optionEvent').empty();
+            LoadEventType();
+        }
+
+    });
+
+
+    $('#optionEvent').change(function () {
+        $('#optionSubEvent').empty();
+        $('#optionSubEvent').selectpicker('refresh');
+    });
+
+
+    function LoadEventType() {
+        jQuery.ajax({
+            type: "POST",
+            url: "@Url.Action("LoadEventTypeRequest", "Main")",
+            dataType: "json",
+            data: { },
+            success: function (operationRef) {
+                if (operationRef.isOperated) {
+                    var dataList = operationRef.dataStack;
+
+                    console.log(dataList);
+
+                    dataList.forEach(function (element) {
+                        var opt = document.createElement('option');
+                        opt.textContent = element["EVENT_NAME"];
+                        opt.value = element["EVENT_TYPE_ID"];
+
+                        $('#optionEvent').append(opt);
+                    });
+                    $('#optionEvent').selectpicker('refresh');
+
+                }
+                else {
+                    swal({ title: "Error !", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+    }
+
+    $('#optionSubEvent').on('show.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+        if ($('#optionSubEvent option').length == 0) {
+            $('#optionSubEvent').empty();
+            GetAllSubEvents();
+        }
+    });
+
+    function GetAllSubEvents() {
+        jQuery.ajax({
+            type: "POST",
+            url: "@Url.Action("LoadSubEventTypeRequest", "Main")",
+            dataType: "json",
+            data: { subEventId: $('#optionEvent').val() },
+            success: function (operationRef) {
+                if (operationRef.isOperated) {
+                    var dataList = operationRef.dataStack;
+
+                    console.log(dataList);
+
+                    dataList.forEach(function (element) {
+                        var opt = document.createElement('option');
+                        opt.textContent = element["SUB_DESCRIPTION"];
+                        opt.value = element["EVENT_SUB_ID"];
+
+                        $('#optionSubEvent').append(opt);
+                    });
+                    $('#optionSubEvent').selectpicker('refresh');
+
+                }
+                else {
+                    swal({ title: "Error !", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+    }
+
+</script>

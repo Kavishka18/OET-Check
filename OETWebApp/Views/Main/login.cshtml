@@ -1,0 +1,139 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutLogin.cshtml";
+}
+
+<div class="container-fluid mt-5">
+    <div class="row">
+
+        <div class="col-sm-9 col-md-6 col-lg-6 mx-auto">
+          <div class="row">
+              <div class="col-md-8 offset-md-2">
+                  <div class="card border-0 shadow rounded-3 my-3" id="login-card">
+                      <div class="card-body p-4 p-sm-5">
+                          <!-- <form action="/QR-generator/authentication.php" method="post"> -->
+                          <div>
+                              <div class="text-center title text-uppercase fw-bolder">
+                                  <h4 class="logging-heading">OET Web App</h4>
+                              </div>
+                              <div class="text-center">
+                                  <img src="~/images/oetlogo.png" class="img-fluid profile-image-pic my-2" alt="profile">
+                              </div>
+                              <div class="form-floating mb-2">
+                                  <input type="text" value="" class="form-control" id="inputServiceNumber" placeholder="username">
+                                  <label for="inputServiceNumber">Service Number</label>
+                              </div>
+                              <div class="form-floating mb-2">
+                                  <input type="password" value="" class="form-control" id="inputPassword" placeholder="Password">
+                                  <label for="inputPassword">Password</label>
+                              </div>
+                   
+                                <div class="d-flex justify-content-between">
+                                    <button class="btn btn-primary btn-login text-uppercase fw-bold" type="submit" name="submit" value="Submit" id="buttonLogin">Sign in</button>
+                                    <button class="btn btn-secondary btn-login text-uppercase fw-bold" type="button" id="buttonRegister">
+                                        Register
+                                    </button>
+                                </div>
+
+                              <hr class="my-2">
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+        </div>
+    </div>
+</div>
+
+@* <div class="nav_background_images">
+    <img class="nav_slt_background_1" src="images/leaf3.png" alt="">
+</div> *@
+
+<script>
+
+
+
+
+    function CheckLogin() {
+
+
+        var serviceNumber = $("#inputServiceNumber").val()
+        var inputPassword = $("#inputPassword").val()
+
+        jQuery.ajax({
+            type: "POST",
+            url: "@Url.Action("LogInPressed","Main")",
+            dataType: "json",
+            data: {
+                serviceNumber: serviceNumber,
+                password: inputPassword
+            },
+
+            success: function (operationRef) {
+                console.log(operationRef);
+                if (operationRef.isOperated) {
+                    window.location.href = '@Url.Action("Dashboard", "Main")';
+                }
+                else {
+                    sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+    }
+
+    function RegisterUser() {
+
+
+        var serviceNumber = $("#inputServiceNumber").val()
+        var inputPassword = $("#inputPassword").val()
+
+        jQuery.ajax({
+            type: "POST",
+            url: "@Url.Action("LogInPressed", "Main")",
+            dataType: "json",
+            data: {
+                serviceNumber: serviceNumber,
+                password: inputPassword
+            },
+
+            success: function (operationRef) {
+                console.log(operationRef);
+                if (operationRef.isOperated) {
+                    window.location.href = '@Url.Action("Dashboard", "Main")';
+                }
+                else {
+                    sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+    }
+
+
+    $("#buttonLogin").click(function () {
+        CheckLogin();       
+    });
+
+    $('#inputPassword').keypress(function (e) {
+        if (e.which == 13) {
+
+            CheckLogin();
+        }
+    });
+
+
+    $("#buttonRegister").click(function () {
+        window.location.href = '@Url.Action("UserRegistration", "Main")';
+    });
+
+</script>

@@ -1,0 +1,114 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutDashBoard.cshtml";
+}
+
+<div class="row min-hgt-page">
+    <div class="col-md-12 pad-page-dashboard">
+        <div class="row">
+            <div class="col-md-12 pad-dash">
+                <div class="row">
+                    <div class="col-md-12 dash-inner main-nav-border">
+                        <table id="tableMain" class="table table-striped table-bordered hover display" style="width:100%">
+                            <thead>
+                                <tr>
+
+                                    <th>Event ID</th>
+                                    <th>Created DTM</th>
+                                    <th>Event Name</th>
+                                    <th>Event Description</th>
+                                    <th>Event Owner</th>
+                                    <th>Event Location</th>
+                                    <th>Remaining Tickets</th>
+                                    <th>Per Ticket Price</th>
+                                    <th>Event Start Date</th>
+                                    <th>Event Closed Date</th>
+                                    <th>Event Helding Date</th>
+
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+
+    ViewEvents();
+    var dataTableMain;
+    var reportName = "Event List";
+    function ViewEvents() {
+
+
+        jQuery.ajax({
+            type: "POST",
+            url: "@Url.Action("LoadAllEventData", "Main")",
+            dataType: "json",
+            data: {},
+            success: function (operationRef) {
+                if (operationRef.isOperated) {
+                    var dataList = operationRef.dataStack;
+                    console.log(dataList);
+
+
+                    if (dataTableMain != null) {
+                        dataTableMain.destroy();
+                    }
+                    dataTableMain = $('#tableMain').DataTable({
+                        "data": dataList,
+                        "columns": [
+
+                            { "data": "EVENT_ID" },
+                            { "data": "CREATED_DTM" },
+                            { "data": "EVENT_NAME" },
+                            { "data": "EVENT_DESCRIPTION" },
+                            { "data": "EVEN_ORAGINSER_NAME" },
+                            { "data": "EVENT_LOCATION" },
+                            { "data": "EVENT_TICKET_SIZE" },
+                            { "data": "EVENT_TICKET_PRICE" },
+                            { "data": "EVENT_START_DATE" },
+                            { "data": "EVENT_END_DATE" },
+                            { "data": "EVENT_HELD_DATE" }
+                        ],
+                        dom: 'Bfrtip',
+                        buttons: [
+                            {
+                                extend: 'copy',
+                                title: reportName
+                            },
+                            'csv',
+                            {
+                                extend: 'excel',
+                                title: reportName
+                            },
+                            {
+                                extend: 'pdf',
+                                title: reportName
+                            },
+                            {
+                                extend: 'print',
+                                title: reportName
+                            }
+                        ]
+                    });
+
+
+                }
+                else {
+                    sweetAlert({ title: "Error", text: operationRef.errorMessage + " " + operationRef.errorShow, type: "error", allowEscapeKey: false, allowOutsideClick: false }).then(function () {
+
+                    });
+                }
+
+            },
+            failure: function (errMsg) {
+                alert(errMsg);
+            }
+        });
+
+    }
+</script>
+

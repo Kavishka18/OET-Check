@@ -1,0 +1,289 @@
+﻿@using Newtonsoft.Json
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OET Web</title>
+    <link rel="icon" type="image/png" href="~/images/oetlogo.png" sizes="32x32">
+    <link href="~/CSS/all.css" rel="stylesheet" />
+    <link href="~/CSS/animations.css" rel="stylesheet" />
+    <link href="~/CSS/jquery.dataTables.min.css" rel="stylesheet" />
+    <link href="~/CSS/buttons.dataTables.min.css" rel="stylesheet" />
+    <link href="~/CSS/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/CSS/roboto.css" rel="stylesheet" />
+    <link href="~/CSS/preloaderSLT.css" rel="stylesheet" />
+    <link href="~/CSS/style.css" rel="stylesheet" />
+    <link href="~/CSS/dashboard.css" rel="stylesheet" />
+
+    <link rel="icon" href="~/Images/oetlogo.png" sizes="16x16" type="image/jpg">
+    <script src="~/scripts/jquery-3.4.1.min.js"></script>
+    <script src="~/scripts/chart.js"></script>
+    <script src="~/scripts/popper.min.js"></script>
+    <script src="~/scripts/bootstrap.min.js"></script>
+    <script src="~/scripts/core.js"></script>
+    <link href="~/CSS/bootstrap-select.min.css" rel="stylesheet" />
+    <script src="~/scripts/bootstrap-select.min.js"></script>
+    <link href="~/CSS/animate.css" rel="stylesheet" />
+    <link href="~/CSS/sweetalert2.css" rel="stylesheet" />
+    <link href="~/CSS/nprogress.css" rel="stylesheet" />
+    <script src="~/scripts/nprogress.js"></script>
+    <script src="~/scripts/sweetalert2.js"></script>
+    <script src="~/scripts/jquery.blockUI.js"></script>
+    <link href="~/CSS/jquery-ui.css" rel="stylesheet" />
+    <script src="~/scripts/jquery-ui.js"></script>
+    <link href="~/CSS/bootstrap-datepicker.min.css" rel="stylesheet" />
+    <script src="~/scripts/bootstrap-datepicker.min.js"></script>
+    <link href="~/CSS/bootstrap4-toggle.min.css" rel="stylesheet" />
+    <script src="~/Scripts/bootstrap4-toggle.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <script src="~/scripts/jquery.dataTables.min.js"></script>
+    <script src="~/scripts/dataTables.buttons.min.js"></script>
+    <script src="~/scripts/buttons.flash.min.js"></script>
+    <script src="~/scripts/jszip.min.js"></script>
+    <script src="~/scripts/pdfmake.min.js"></script>
+    <script src="~/scripts/vfs_fonts.js"></script>
+    <script src="~/scripts/buttons.html5.min.js"></script>
+    <script src="~/Scripts/buttons.print.min.js"></script>
+    <link href="~/CSS/bootstrap-datetimepicker.css" rel="stylesheet" />
+    <script src="~/scripts/moment.js"></script>
+    <script src="~/scripts/bootstrap-datetimepicker.min.js"></script>
+
+    <link href="~/CSS/fontCss.css" rel="stylesheet" />
+    <link href="~/CSS/layout.css" rel="stylesheet" /> @*new*@
+    <link href="~/CSS/allStyle.css" rel="stylesheet" /> @*new*@
+    <script type="module" src="~/Scripts/ionicons.esm.js">
+    </script>
+    <script type="nomodule" src="~/Scripts/ionicons.js">
+
+    </script>
+
+    <script src="~/Scripts/countUp.js"></script>
+</head>
+<body>
+
+       @inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor
+    @{
+        var sessionUser = HttpContextAccessor.HttpContext.Session.GetString("userObject");
+        var userObject = JsonConvert.DeserializeObject<dynamic>(sessionUser);
+    }
+   
+                <header class="header-main" id="nav_navbar">
+                    <!-- <a href="#" class="logo">Logo</a> -->
+                    <a class="nav_navbar-brand" href="@Url.Action("DashBoard", "Main")">
+                    <img src="~/images/oetlogo.png" alt="Logo" class="nav_main" id="logo">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         <img src="~/images/oetlogo.png" alt="Logo_mini" class="nav_sub" id="logo_mini">
+                    </a>
+
+
+
+                    <div class="nav_group">
+                        <ul class="nav_navigation">
+                            <!-- <li><a href="#">Workflow manager</a></li> -->
+                            <li class="nav-item dropdown">
+                                <a href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="text-uppercase">Event Management</a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+
+                        @if (userObject["role"] == "1" || userObject["role"] == "2")
+                        {
+                            <a class="dropdown-item mt-2" style="padding:0px" href="@Url.Action("CreateEvent", "Event")">
+                                <p class="text-center text-uppercase">Create Event</p>
+                            </a>
+                            <a class="dropdown-item mt-2" style="padding:0px" href="@Url.Action("SolvedEvetList", "Event")">
+                                <p class="text-center text-uppercase">Solved Ticket History</p>
+                            </a>
+                        }
+                        else if (userObject["role"] == "3")
+                        {
+                            <a class="dropdown-item mt-2" style="padding:0px" href="">
+                                <p class="text-center text-uppercase">User</p>
+                            </a>
+                        }
+                        else
+                        {
+                            <a class="dropdown-item mt-2" style="padding:0px" href="">
+                                <p class="text-center text-uppercase">Oraganizer</p>
+                            </a>
+                        }
+
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="text-uppercase">Reports Managements</a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                @if (userObject["role"] == "1")
+                                {
+                            <a class="dropdown-item px-2 mt-2" style="padding:0px" href="@Url.Action("UsersReports", "Reports")">
+                                        <p class="text-center text-uppercase">User Reports</p>
+                                    </a>
+                            <a class="dropdown-item px-2 mt-2" style="padding:0px" href="@Url.Action("Events", "Reports")">
+                                        <p class="text-center text-uppercase">Events Reports</p>
+                                    </a>
+                                }
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="text-uppercase">Payment Service</a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                  
+
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="text-uppercase">User Configuration</a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                  
+
+                                    @if (userObject["role"] == "1")
+                                    {
+                                        <a class="dropdown-item px-2 mt-2" style="padding:0px" href="@Url.Action("UserManagement", "Main")">
+                                            <p class="text-center text-uppercase">User Management</p>
+                                        </a>
+                                    }
+
+                                 
+                                </div>
+                            </li>
+                        </ul>
+                        @*<ion-icon name="menu-outline" class="nav_menuToggle"></ion-icon>*@
+                        <i class="fas fa-bars nav_menuToggle"></i>
+                        <div class="nav_user" onclick="profileToggle();">
+                                                                                                                                                                                                                                                                                                                                                                                                                                <img src="~/images/oetlogo.png" alt="user">
+                        </div>
+                        <div class="nav_profile_details">
+                            <div class="nav_menu">
+                                <div class="nav_user-info">
+                                    <img src="~/images/oetlogo.png" class="nav_user-pic" alt="">
+                                    <h3>Hi<br><span>@userObject["callingName"]</span></h3>
+
+                                </div>
+                                <hr>
+                                <ul class="padding-left-25">
+                                <li><img src="~/images/trolley.png"><a href="@Url.Action("Cart", "Payment")">Cart</a></li>
+                                            <li><img src="~/images/profile.png"><a href="#">Profile</a></li>
+                                <li><img src="~/images/setting.png"><a href="@Url.Action("EditPassword", "Main")">Settings</a></li>
+                                    <li><img src="~/images/logout.png"><a href="@Url.Action("Logout", "Main")">Logout</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </header>
+
+
+
+
+
+    <div class="row min-95">
+        <div class="col-md-12 body-height">
+            @RenderBody()
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="col-md-12 slt-footer">
+            <p>
+                <span style="color: #fff;">© 2025 | POWERED BY</span>
+                <span style="color: #004aad;">OET</span>
+                <span style="color: #7ed957;">WEB</span>
+                <span style="color: #004aad;"></span>
+            </p>
+
+        </div>
+    </div>
+
+    <div class="preloader-wrapper" id="customPreloader">
+        <div id="cssload-loader">
+            <img src="~/images/slglogo.png" class="slt-loading" />
+            <div class="cssload-dot"></div>
+            <div class="cssload-dot"></div>
+            <div class="cssload-dot"></div>
+            <div class="cssload-dot"></div>
+            <div class="cssload-dot"></div>
+            <div class="cssload-dot"></div>
+            <div class="cssload-dot"></div>
+            <div class="cssload-dot"></div>
+        </div>
+    </div>
+
+
+
+    <script src="~/scripts/css3-animate-it.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            $('.nav-item.dropdown').hover(
+                function () {
+                    // Mouse over
+                    $('.dropdown-menu', this).stop(true, true).fadeIn('slow');
+                },
+                function () {
+                    // Mouse out
+                    $('.dropdown-menu', this).stop(true, true).fadeOut('slow');
+                }
+            );
+        });
+    </script>
+
+    <script>
+
+        $.ajaxSetup({ global: true });
+        $('document').ready(function () {
+            $(document).ajaxStart(function () {
+
+                //$.blockUI({ message: null });
+                //NProgress.configure({ showSpinner: false });
+                $("#customPreloader").addClass("active");
+                //NProgress.start();
+            });
+
+            $(document).ajaxStop(function () {
+                NProgress.done(true);
+                //$.unblockUI();
+                $("#customPreloader").removeClass("active");
+            });
+        });
+
+        /*startNavbarScript*/
+        function profileToggle() {
+            const toggleprofile = document.querySelector('.nav_menu');
+            toggleprofile.classList.toggle('active');
+        }
+
+        document.addEventListener('click', function (event) {
+            const toggleprofile = document.querySelector('.nav_menu');
+            const user = document.querySelector('.nav_user');
+            const isClickInsideMenu = toggleprofile.contains(event.target);
+            const isClickOnUser = user.contains(event.target);
+
+            if (!isClickInsideMenu && !isClickOnUser) {
+                toggleprofile.classList.remove('active');
+            }
+        });
+
+
+        let navigation = document.querySelector('.nav_navigation');
+        let menuToggle = document.querySelector('.nav_menuToggle');
+        let header = document.querySelector('header');
+
+        menuToggle.onclick = function () {
+            header.classList.toggle('open');
+        }
+
+        var content = document.getElementsByTagName('body')[0];
+        var navColor = document.getElementsByTagName('header')[0]; //delete
+        var logo = document.getElementById('logo');
+        var logo_mini = document.getElementById('logo_mini');
+        var menu_toggle = document.querySelector('.nav_menuToggle');
+        var navigation_dark = document.querySelector('.nav_navigation');
+        var group = document.querySelector('.nav_group');
+                                /*endNavbarScript*/
+
+
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

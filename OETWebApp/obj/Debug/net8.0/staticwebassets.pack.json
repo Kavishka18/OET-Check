@@ -1,0 +1,785 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\OETWebApp.bundle.scp.css",
+      "PackagePath": "staticwebassets\\OETWebApp.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\Data\\sample.jpg",
+      "PackagePath": "staticwebassets\\Data\\sample.jpg"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\Images\\back.png",
+      "PackagePath": "staticwebassets\\Images\\back.png"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\Images\\logout.png",
+      "PackagePath": "staticwebassets\\Images\\logout.png"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\Images\\oetlogo.png",
+      "PackagePath": "staticwebassets\\Images\\oetlogo.png"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\Images\\profile.png",
+      "PackagePath": "staticwebassets\\Images\\profile.png"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\Images\\setting.png",
+      "PackagePath": "staticwebassets\\Images\\setting.png"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\Images\\trolley.png",
+      "PackagePath": "staticwebassets\\Images\\trolley.png"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\MonthPicker.min.css",
+      "PackagePath": "staticwebassets\\css\\MonthPicker.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\PrintStyle.css",
+      "PackagePath": "staticwebassets\\css\\PrintStyle.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\all.css",
+      "PackagePath": "staticwebassets\\css\\all.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\allStyle.css",
+      "PackagePath": "staticwebassets\\css\\allStyle.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\animate.css",
+      "PackagePath": "staticwebassets\\css\\animate.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\animations.css",
+      "PackagePath": "staticwebassets\\css\\animations.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\bootstrap-datepicker.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-datepicker.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\bootstrap-datetimepicker.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-datetimepicker.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\bootstrap-select.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-select.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\bootstrap4-toggle.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap4-toggle.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\buttons.dataTables.min.css",
+      "PackagePath": "staticwebassets\\css\\buttons.dataTables.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\ccslogin.css",
+      "PackagePath": "staticwebassets\\css\\ccslogin.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\dashboard.css",
+      "PackagePath": "staticwebassets\\css\\dashboard.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fontCss.css",
+      "PackagePath": "staticwebassets\\css\\fontCss.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\IskoolaPota.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\IskoolaPota.ttf"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOkCnqEu92Fr1MmgVxEIzIFKw.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOkCnqEu92Fr1MmgVxEIzIFKw.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOkCnqEu92Fr1MmgVxFIzIFKw.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOkCnqEu92Fr1MmgVxFIzIFKw.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOkCnqEu92Fr1MmgVxGIzIFKw.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOkCnqEu92Fr1MmgVxGIzIFKw.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOkCnqEu92Fr1MmgVxHIzIFKw.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOkCnqEu92Fr1MmgVxHIzIFKw.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOkCnqEu92Fr1MmgVxIIzI.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOkCnqEu92Fr1MmgVxIIzI.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOkCnqEu92Fr1MmgVxLIzIFKw.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOkCnqEu92Fr1MmgVxLIzIFKw.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOkCnqEu92Fr1MmgVxMIzIFKw.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOkCnqEu92Fr1MmgVxMIzIFKw.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fABc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fABc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fBBc4.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fBBc4.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fBxc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fBxc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fCBc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fCBc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fCRc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fCRc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fChc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fChc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fCxc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmEU9fCxc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fABc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fABc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fBBc4.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fBBc4.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fBxc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fBxc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fCBc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fCBc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fCRc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fCRc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fChc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fChc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fCxc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmSU5fCxc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfABc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfABc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfBBc4.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfBBc4.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfBxc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfBxc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfCBc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfCBc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfCRc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfCRc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfChc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfChc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfCxc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmWUlfCxc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfABc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfABc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfBBc4.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfBBc4.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfBxc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfBxc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfCBc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfCBc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfCRc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfCRc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfChc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfChc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfCxc4EsA.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOlCnqEu92Fr1MmYUtfCxc4EsA.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOmCnqEu92Fr1Mu4WxKOzY.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOmCnqEu92Fr1Mu4WxKOzY.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOmCnqEu92Fr1Mu4mxK.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOmCnqEu92Fr1Mu4mxK.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOmCnqEu92Fr1Mu5mxKOzY.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOmCnqEu92Fr1Mu5mxKOzY.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOmCnqEu92Fr1Mu72xKOzY.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOmCnqEu92Fr1Mu72xKOzY.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOmCnqEu92Fr1Mu7GxKOzY.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOmCnqEu92Fr1Mu7GxKOzY.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOmCnqEu92Fr1Mu7WxKOzY.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOmCnqEu92Fr1Mu7WxKOzY.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\KFOmCnqEu92Fr1Mu7mxKOzY.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\KFOmCnqEu92Fr1Mu7mxKOzY.woff2"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\fonts\\TimesNewRoman.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\TimesNewRoman.ttf"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\jquery-ui.css",
+      "PackagePath": "staticwebassets\\css\\jquery-ui.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\jquery.dataTables.css",
+      "PackagePath": "staticwebassets\\css\\jquery.dataTables.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\jquery.dataTables.min.css",
+      "PackagePath": "staticwebassets\\css\\jquery.dataTables.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\layout.css",
+      "PackagePath": "staticwebassets\\css\\layout.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\layoutLogin.css",
+      "PackagePath": "staticwebassets\\css\\layoutLogin.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\newCSS\\allStyle.css",
+      "PackagePath": "staticwebassets\\css\\newCSS\\allStyle.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\newCSS\\layout.css",
+      "PackagePath": "staticwebassets\\css\\newCSS\\layout.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\newCSS\\layoutLogin.css",
+      "PackagePath": "staticwebassets\\css\\newCSS\\layoutLogin.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\newCSS\\newStyle.css",
+      "PackagePath": "staticwebassets\\css\\newCSS\\newStyle.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\newStyle.css",
+      "PackagePath": "staticwebassets\\css\\newStyle.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\nprogress.css",
+      "PackagePath": "staticwebassets\\css\\nprogress.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\preloaderSLT.css",
+      "PackagePath": "staticwebassets\\css\\preloaderSLT.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\publicLayout.css",
+      "PackagePath": "staticwebassets\\css\\publicLayout.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\publicLogin.css",
+      "PackagePath": "staticwebassets\\css\\publicLogin.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\receiptStyle.css",
+      "PackagePath": "staticwebassets\\css\\receiptStyle.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\roboto.css",
+      "PackagePath": "staticwebassets\\css\\roboto.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\sweetalert2.css",
+      "PackagePath": "staticwebassets\\css\\sweetalert2.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\css\\timeline.css",
+      "PackagePath": "staticwebassets\\css\\timeline.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\MonthPicker.min.js",
+      "PackagePath": "staticwebassets\\scripts\\MonthPicker.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\ai.0.22.9-build00167.js",
+      "PackagePath": "staticwebassets\\scripts\\ai.0.22.9-build00167.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\ai.0.22.9-build00167.min.js",
+      "PackagePath": "staticwebassets\\scripts\\ai.0.22.9-build00167.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\bootstrap-datepicker.min.js",
+      "PackagePath": "staticwebassets\\scripts\\bootstrap-datepicker.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\bootstrap-datetimepicker.min.js",
+      "PackagePath": "staticwebassets\\scripts\\bootstrap-datetimepicker.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\bootstrap-notify.min.js",
+      "PackagePath": "staticwebassets\\scripts\\bootstrap-notify.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\bootstrap-select.min.js",
+      "PackagePath": "staticwebassets\\scripts\\bootstrap-select.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\bootstrap.js",
+      "PackagePath": "staticwebassets\\scripts\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\scripts\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\bootstrap4-toggle.min.js",
+      "PackagePath": "staticwebassets\\scripts\\bootstrap4-toggle.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\buttons.flash.min.js",
+      "PackagePath": "staticwebassets\\scripts\\buttons.flash.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\buttons.html5.min.js",
+      "PackagePath": "staticwebassets\\scripts\\buttons.html5.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\buttons.print.min.js",
+      "PackagePath": "staticwebassets\\scripts\\buttons.print.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\chart.js",
+      "PackagePath": "staticwebassets\\scripts\\chart.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\chartjs-plugin-labels.js",
+      "PackagePath": "staticwebassets\\scripts\\chartjs-plugin-labels.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\core.js",
+      "PackagePath": "staticwebassets\\scripts\\core.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\countUp.js",
+      "PackagePath": "staticwebassets\\scripts\\countUp.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\countUp.min.js",
+      "PackagePath": "staticwebassets\\scripts\\countUp.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\countUp.umd.js",
+      "PackagePath": "staticwebassets\\scripts\\countUp.umd.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\countUp.withPolyfill.min.js",
+      "PackagePath": "staticwebassets\\scripts\\countUp.withPolyfill.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\css3-animate-it.js",
+      "PackagePath": "staticwebassets\\scripts\\css3-animate-it.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\dataTables.buttons.min.js",
+      "PackagePath": "staticwebassets\\scripts\\dataTables.buttons.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\ionicons.esm.js",
+      "PackagePath": "staticwebassets\\scripts\\ionicons.esm.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\ionicons.js",
+      "PackagePath": "staticwebassets\\scripts\\ionicons.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery-1.10.2.intellisense.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery-1.10.2.intellisense.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery-1.10.2.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery-1.10.2.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery-1.10.2.min.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery-1.10.2.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery-1.10.2.min.map",
+      "PackagePath": "staticwebassets\\scripts\\jquery-1.10.2.min.map"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery-3.4.1.min.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery-3.4.1.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery-ui.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery-ui.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery.blockUI.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery.blockUI.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery.dataTables.min.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery.dataTables.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery.validate-vsdoc.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery.validate-vsdoc.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\scripts\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\jszip.min.js",
+      "PackagePath": "staticwebassets\\scripts\\jszip.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\modernizr-2.6.2.js",
+      "PackagePath": "staticwebassets\\scripts\\modernizr-2.6.2.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\moment.js",
+      "PackagePath": "staticwebassets\\scripts\\moment.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\nprogress.js",
+      "PackagePath": "staticwebassets\\scripts\\nprogress.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\pdfmake.min.js",
+      "PackagePath": "staticwebassets\\scripts\\pdfmake.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\popper.min.js",
+      "PackagePath": "staticwebassets\\scripts\\popper.min.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\site.js",
+      "PackagePath": "staticwebassets\\scripts\\site.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\sweetalert2.js",
+      "PackagePath": "staticwebassets\\scripts\\sweetalert2.js"
+    },
+    {
+      "Id": "D:\\Freelance\\Fiverr\\2025\\2025-08-31\\OETWebApp\\OETWebApp\\wwwroot\\scripts\\vfs_fonts.js",
+      "PackagePath": "staticwebassets\\scripts\\vfs_fonts.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.OETWebApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.OETWebApp.props",
+      "PackagePath": "build\\OETWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.OETWebApp.props",
+      "PackagePath": "buildMultiTargeting\\OETWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.OETWebApp.props",
+      "PackagePath": "buildTransitive\\OETWebApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
